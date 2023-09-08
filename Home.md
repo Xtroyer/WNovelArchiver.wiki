@@ -25,7 +25,7 @@ Now that you've added the novel code input text, we have to launch the script.
 Launch your OS command line console (go to the directory) and type `python archive_updater.py d`   
 Wait till it's finished.
 
-#### How to update
+### How to update
 Open the os command line console, and type `python archive_updater.py u`.   
 It will update every novel folder in the novel_list folder.
 
