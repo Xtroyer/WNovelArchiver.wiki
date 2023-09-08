@@ -1,9 +1,9 @@
 Welcome to the WNovelArchiver wiki!
 
-# What is this program?
+### What is this program?
 This is a python script (CLI) that saves web pages content in .txt format.
 
-## Any prerequisites ?
+### Any prerequisites ?
 Have python and the different libraries used installed.
 they can be downloaded with `pip install -r requirements.txt`
 
